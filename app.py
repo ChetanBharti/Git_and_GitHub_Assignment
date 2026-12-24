@@ -5,14 +5,16 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return """
-    <h1>My To-Do Application</h1>
+    <h2>TO-DO List</h2>
 
-    <form action="/submittodoitem" method="POST">
-    <input name="itemName" placeholder="Item Name" required>
+    <form>
+        <label>Item Name:</label>
+        <input type="text" name="itemName" required>
     <br><br>
 
-    <textarea name="itemDescription" placeholder ="itemDescription" required></textarea>
-    <br><br>
+    <label>Item Description:</label>
+        <textarea name="itemDescription" required></textarea>
+        <br><br>
 
     <button type="submit">submit</button>
     </form>

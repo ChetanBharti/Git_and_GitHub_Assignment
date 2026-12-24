@@ -1,4 +1,4 @@
-from flask import Flask, jsonify, request, render_template_string
+from flask import Flask, jsonify, request, render_template_string, json
 
 app = Flask(__name__)
 
@@ -20,10 +20,9 @@ def home():
 
 @app.route("/api")
 def api():
-    return jsonify([
-            {"name": "Learn Git"},
-            {"name": "Practise Flask"}
-        ])
+   with open("data.json","r") as file:
+       data = json.load(file)
+       return jsonify(data)
 
 @app.route("/submittodoitem", methods =["POST"])
 def sumit_todo():

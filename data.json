@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Learn Git",
+        "description" : "Understand Git and Github"
+    },
+    {
+        "name": "Practise Flask",
+        "description" : "Build a Flask application"  
+    },
+    {
+        "name":"Learn DevOps",
+        "description" : "Understand DevOps basics"
+    }
+]

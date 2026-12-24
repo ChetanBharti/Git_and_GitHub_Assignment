@@ -19,6 +19,10 @@ def home():
     <label>Item UUID:</label>
             <input type="text" name="itemUUID" required>
             <br><br>
+    
+    <label>Item Hash:</label>
+            <input type="text" name="itemHash" required>
+            <br><br>
 
     <label>Item Description:</label>
         <textarea name="itemDescription" required></textarea>
